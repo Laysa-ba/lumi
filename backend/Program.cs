@@ -28,6 +28,7 @@ builder.Services.AddDbContext<AppDbContext>(options =>
     options.UseSqlite("Data Source=lumi.db"));
 
 builder.Services.AddSingleton<TokenService>();
+builder.Services.AddScoped<GeradorLocalService>();
 
 builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
     .AddJwtBearer(options =>
