@@ -1,0 +1,25 @@
+# .NET / C#
+backend/bin/
+backend/obj/
+.vs/
+*.user
+
+# Banco de dados SQLite local
+backend/*.db
+backend/*.db-shm
+backend/*.db-wal
+
+# Segredos e variáveis de ambiente (chaves de IA, JWT etc.)
+.env
+.env.*
+backend/appsettings.Local.json
+backend/appsettings.*.local.json
+
+# Angular / Node
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+
+# Sistema
+.DS_Store
+Thumbs.db
